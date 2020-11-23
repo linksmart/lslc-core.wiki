@@ -19,5 +19,5 @@ A Device Connector must implement the following functionality:
 
 ## Implementations
 
--   [Device Gateway](https://docs.linksmart.eu/display/DGW): a lightweight, natively-compiled Device Connector for integration of various devices through stdin/stdout communication with device-specific agents for rapid prototyping of IoT applications.
--   [Thing Publisher](https://docs.linksmart.eu/display/TP): a service for exposing proprietary sensor data in the OGC SensorThings format over MQTT.
+-   [Device Gateway](https://github.com/linksmart/device-gateway): a lightweight, natively-compiled Device Connector for integration of various devices through stdin/stdout communication with device-specific agents for rapid prototyping of IoT applications.
+-   [Thing Publisher](https://github.com/linksmart/thing-directory): a service for exposing proprietary sensor data in the OGC SensorThings format over MQTT.
