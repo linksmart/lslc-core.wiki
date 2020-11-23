@@ -38,8 +38,9 @@ lslc-core - core components
 lslc-sdk - client libraries and SDKs
 lslc-dev - development stuff: build scripts, etc
 dgw-dashboard - dashboard for Device Gateway (fork of the freeboard)
-  
 
+# Security  
+The API security is implemented using [go-sec](https://github.com/linksmart/go-sec) library.
 # Service Discovery
 
 LinkSmart LocalConnect uses [zeroconf/DNS-SD](http://dns-sd.org/) for building smart environments with little to no manual network configuration.  
